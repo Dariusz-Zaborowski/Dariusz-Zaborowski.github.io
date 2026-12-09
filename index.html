@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imię Nazwisko – programista ABAP</title>
+<meta name="description" content="Strona z moimi umiejętnościami: programowanie w ABAP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --ink: #1b2430;
+    --muted: #5b6676;
+    --line: #d9dee6;
+    --accent: #1f4fd8;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 18px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+  h1 { font-size: 2.6rem; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 0.75rem; }
+  .lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 3.5rem; max-width: 32rem; }
+  h2 { font-size: 1.1rem; font-weight: 600; margin: 0 0 1rem; }
+  section { margin-bottom: 3.5rem; }
+  .skill { border-top: 1px solid var(--line); padding: 1.25rem 0; }
+  .skill:last-child { border-bottom: 1px solid var(--line); }
+  .skill h3 { font-size: 1.2rem; font-weight: 600; margin: 0 0 0.25rem; }
+  .skill p { margin: 0; color: var(--muted); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  footer { color: var(--muted); font-size: 0.85rem; }
+  @media (max-width: 480px) {
+    html { font-size: 16px; }
+    h1 { font-size: 2.1rem; }
+    main { padding-top: 2.5rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Imię Nazwisko</h1>
+    <p class="lead">Programista ABAP. Tworzę i rozwijam oprogramowanie w systemach SAP.</p>
+  </header>
+
+  <section aria-labelledby="umiejetnosci">
+    <h2 id="umiejetnosci">Umiejętności</h2>
+
+    <div class="skill">
+      <h3>ABAP</h3>
+      <p>Programowanie w języku ABAP w systemach SAP.</p>
+    </div>
+
+    <!-- Kolejną umiejętność dodasz, kopiując cały blok poniżej i zmieniając tekst:
+    <div class="skill">
+      <h3>Nazwa umiejętności</h3>
+      <p>Krótki opis.</p>
+    </div>
+    -->
+  </section>
+
+  <section aria-labelledby="kontakt">
+    <h2 id="kontakt">Kontakt</h2>
+    <p>Napisz do mnie: <a href="mailto:twoj@adres.pl">twoj@adres.pl</a></p>
+  </section>
+
+  <footer>© 2026 Imię Nazwisko</footer>
+</main>
+</body>
+</html>
